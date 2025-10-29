@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text"placeholder="select a order: motor parts, gold bolts, short"Id="txt_order">
+    <button onclick="identify()">GO</button>
+    <h2 id="text"></h2>
+    <h2 id="1"></h2>
+    <h2 id="2"></h2>
+    <h2 id="3"></h2>
+    <h2 id="4"></h2>
+
+    <script>
+     function identify(){
+     let order = document.getElementById("txt_order").value;
+
+     switch(order){
+        case "motor parts":
+            document.getElementById("1").innerText = "swingarm";
+            document.getElementById("2").innerText = "power pipe";
+            document.getElementById("3").innerText = "ruder tire";
+            break;
+
+        case "gold bolts":
+            document.getElementById("1").innerText = "flower bolts";
+            document.getElementById("2").innerText = "silver bolts";
+            document.getElementById("3").innerText = "Gr5 bolts";
+            document.getElementById("4").innerText = "cnc bolts";
+            break;
+
+        case "short":
+            document.getElementById("1").innerText = "urban";
+            document.getElementById("2").innerText = "fubo";
+            document.getElementById("3").innerText = "rrj";
+            document.getElementById("3").innerText = "jersey short";
+            break;
+        
+            }
+        }
+    </script>
+    
+</body>
+</html>
